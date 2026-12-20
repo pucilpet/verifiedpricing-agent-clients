@@ -1,5 +1,7 @@
 # VerifiedPricing agent clients
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pucilpet-verifiedpricing-agent-clients-f82e82c7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pucilpet-verifiedpricing-agent-clients-f82e82c7)
+
 Python REST client, CLI and MCP tools for pricing snapshots, source citations,
 comparisons and explicit research requests.
 

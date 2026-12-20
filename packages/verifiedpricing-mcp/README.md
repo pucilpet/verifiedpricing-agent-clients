@@ -1,5 +1,7 @@
 # VerifiedPricing MCP 0.3.2
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pucilpet-verifiedpricing-agent-clients-f82e82c7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pucilpet-verifiedpricing-agent-clients-f82e82c7)
+
 Separate gateway over `verifiedpricing-client==0.1.3`, pinned to the
 official Python SDK `mcp==2.3.0`. Runtime SDK dependencies belong in this
 package's isolated environment; do not upgrade engine dependencies to install
